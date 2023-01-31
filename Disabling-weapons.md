@@ -1,13 +1,14 @@
-* `HITMARKER_WEAPON_FIST`
-  * Урон получен кулаком
-* `HITMARKER_DEATH_UNDER_VEHICLE`
-  * Игрок умер под транспортом или от винтов вертолета
-* `HITMARKER_ALL_EXPLOSION`
-  * Игрок умер от взрыва
-* `HITMARKER_AIR_VEHICLE_WEAPON_MINIGUN`
-  * Игрок умер от спец оружие воздушного транспорта пулемет
-* `HITMARKER_AIR_VEHICLE_WEAPON_ROCKETS`
-  * Игрок умер от спец оружие воздушного транспорта ракета
+Дополнительные определение для хитмаркера
+
+| Icon |Definition            | ID  | Notes | 
+-------|-----------------|-----|-------|
+| ![](https://assets.open.mp/assets/images/deathIcons/death-fist.gif) | HITMARKER_WEAPON_FIST | 0   | Урон получен кулаком |
+| ![](https://assets.open.mp/assets/images/deathIcons/death-heliBlades.gif) | HITMARKER_DEATH_UNDER_VEHICLE | 50 | Игрок умер под транспортом или от винтов вертолета |
+| ![](https://assets.open.mp/assets/images/deathIcons/death-explosion.gif) | HITMARKER_ALL_EXPLOSION | 51 | Игрок умер от взрыва |
+| ![](https://assets.open.mp/assets/images/deathIcons/death-m4.gif) | HITMARKER_AIR_VEHICLE_WEAPON_MINIGUN | 52 | Игрок умер от спец оружие воздушного транспорта пулемет |
+| ![](https://assets.open.mp/assets/images/deathIcons/death-explosion.gif) | HITMARKER_AIR_VEHICLE_WEAPON_ROCKETS | 53 | Игрок умер от спец оружие воздушного транспорта ракета |
+
+
 
 ### Usage
 ```pawn
@@ -17,124 +18,56 @@ HitmarkerDisableWeapon(playerid, HITMARKER_AIR_VEHICLE_WEAPON_MINIGUN, true);
 ---
 Standard file **a_samp.inc**
 
-| Name           | Weapon IDs | Definition          |
------------------|------------|---------------------|
-| Brass Knuckles | 1          | WEAPON_BRASSKNUCKLE |
-
-Golf Club | 2 | WEAPON_GOLFCLUB
-Nite Stick 3 | WEAPON_NITESTICK
-Knife | 4 | WEAPON_KNIFE
-Baseball Bat | 5 | WEAPON_BAT
-Shovel | 6 | WEAPON_SHOVEL |
-Pool Cue | 7 | WEAPON_POOLSTICK
-Katana | 8 | WEAPON_KATANA
-Chainsaw | 9 | WEAPON_CHAINSAW
-
-
-#define 1 | WEAPON_BRASSKNUCKLE |
-#define WEAPON_GOLFCLUB					(2)
-#define WEAPON_NITESTICK				(3)
-#define WEAPON_KNIFE					(4)
-#define WEAPON_BAT						(5)
-#define WEAPON_SHOVEL					(6)
-#define WEAPON_POOLSTICK				(7)
-#define WEAPON_KATANA					(8)
-#define WEAPON_CHAINSAW					(9)
-#define WEAPON_DILDO					(10)
-#define WEAPON_DILDO2					(11)
-#define WEAPON_VIBRATOR					(12)
-#define WEAPON_VIBRATOR2				(13)
-#define WEAPON_FLOWER					(14)
-#define WEAPON_CANE						(15)
-#define WEAPON_GRENADE					(16)
-#define WEAPON_TEARGAS					(17)
-#define WEAPON_MOLTOV					(18)
-#define WEAPON_COLT45					(22)
-#define WEAPON_SILENCED					(23)
-#define WEAPON_DEAGLE					(24)
-#define WEAPON_SHOTGUN					(25)
-#define WEAPON_SAWEDOFF					(26)
-#define WEAPON_SHOTGSPA					(27)
-#define WEAPON_UZI						(28)
-#define WEAPON_MP5						(29)
-#define WEAPON_AK47						(30)
-#define WEAPON_M4						(31)
-#define WEAPON_TEC9						(32)
-#define WEAPON_RIFLE					(33)
-#define WEAPON_SNIPER					(34)
-#define WEAPON_ROCKETLAUNCHER			(35)
-#define WEAPON_HEATSEEKER				(36)
-#define WEAPON_FLAMETHROWER				(37)
-#define WEAPON_MINIGUN					(38)
-#define WEAPON_SATCHEL					(39)
-#define WEAPON_BOMB						(40)
-#define WEAPON_SPRAYCAN					(41)
-#define WEAPON_FIREEXTINGUISHER			(42)
-#define WEAPON_CAMERA					(43)
-#define WEAPON_PARACHUTE				(46)
-#define WEAPON_VEHICLE					(49)
-#define WEAPON_DROWN					(53)
-#define WEAPON_COLLISION				(54)
+| Icon | Name           | Weapon IDs | Definition          |
+-------|----------------|------------|---------------------|
+| ![](https://assets.open.mp/assets/images/deathIcons/death-fist.gif) | Fist | 0          | - |
+| ![](https://assets.open.mp/assets/images/deathIcons/death-brassKnuckles.gif) | Brass Knuckles | 1          | WEAPON_BRASSKNUCKLE |
+| ![](https://assets.open.mp/assets/images/deathIcons/death-golfClub.gif) | Golf Club | 2 | WEAPON_GOLFCLUB |
+| ![](https://assets.open.mp/assets/images/deathIcons/death-nightstick.gif) | Nite Stick | 3 | WEAPON_NITESTICK |
+| ![](https://assets.open.mp/assets/images/deathIcons/death-knife.gif)  | Knife | 4 | WEAPON_KNIFE |
+| ![](https://assets.open.mp/assets/images/deathIcons/death-baseballBat.gif) | Baseball Bat | 5 | WEAPON_BAT |
+| ![](https://assets.open.mp/assets/images/deathIcons/death-shovel.gif) | Shovel | 6 | WEAPON_SHOVEL |
+| ![](https://assets.open.mp/assets/images/deathIcons/death-poolCue.gif) | Pool Cue | 7 | WEAPON_POOLSTICK |
+| ![](https://assets.open.mp/assets/images/deathIcons/death-katana.gif) | Katana | 8 | WEAPON_KATANA |
+| ![](https://assets.open.mp/assets/images/deathIcons/death-chainsaw.gif) | Chainsaw | 9 | WEAPON_CHAINSAW | 
+| ![](https://assets.open.mp/assets/images/deathIcons/death-purpleDildo.gif) | Dildo | 10 | WEAPON_DILDO |
+| ![](https://assets.open.mp/assets/images/deathIcons/death-dildo.gif) | Dildo | 11 | WEAPON_DILDO2 |
+| ![](https://assets.open.mp/assets/images/deathIcons/death-vibrator.gif) | Vibrator | 12 | WEAPON_VIBRATOR | 
+| ![](https://assets.open.mp/assets/images/deathIcons/death-silverVibrator.gif) | Vibrator | 13 | WEAPON_VIBRATOR2 | 
+| ![](https://assets.open.mp/assets/images/deathIcons/death-flowers.gif) | Flowers | 14 | WEAPON_FLOWER |
+| ![](https://assets.open.mp/assets/images/deathIcons/death-cane.gif) | Cane | 15 | WEAPON_CANE |
+| ![](https://assets.open.mp/assets/images/deathIcons/death-grenade.gif) | Grenade | 16 | WEAPON_GRENADE |
+| ![](https://assets.open.mp/assets/images/deathIcons/death-tearGas.gif) | Teargas | 17 | WEAPON_TEARGAS |
+| ![](https://assets.open.mp/assets/images/deathIcons/death-molotovCocktail.gif) | Molotov Cocktail | 18 | WEAPON_MOLTOV |
+| ![](https://assets.open.mp/assets/images/deathIcons/death-9mm.gif) | Colt 45 | 23| WEAPON_COLT45 |
+| ![](https://assets.open.mp/assets/images/deathIcons/death-silenced9mm.gif) | Silenced Pistol | 23 | WEAPON_SILENCED |
+| ![](https://assets.open.mp/assets/images/deathIcons/death-desertEagle.gif) | Desert Eagle | 24 | WEAPON_DEAGLE |
+| ![](https://assets.open.mp/assets/images/deathIcons/death-shotgun.gif) | Shotgun | 25 | WEAPON_SHOTGUN |
+| ![](https://assets.open.mp/assets/images/deathIcons/death-sawnoffShotgun.gif) | Sawn-off Shotgun | 26 | WEAPON_SAWEDOFF |
+| ![](https://assets.open.mp/assets/images/deathIcons/death-combatShotgun.gif) | Combat Shotgun | 27 | WEAPON_SHOTGSPA |
+| ![](https://assets.open.mp/assets/images/deathIcons/death-microSMG-Uzi.gif) | UZI | 28 | WEAPON_UZI |
+| ![](https://assets.open.mp/assets/images/deathIcons/death-mp5.gif) | MP5 | 29 | WEAPON_MP5 |
+| ![](https://assets.open.mp/assets/images/deathIcons/death-ak47.gif) | AK-47 | 30 | WEAPON_AK47 |
+| ![](https://assets.open.mp/assets/images/deathIcons/death-m4.gif) | M4 | 31 | WEAPON_M4 |
+| ![](https://assets.open.mp/assets/images/deathIcons/death-tec9.gif) | TEC9 | 32 | WEAPON_TEC9 |
+| ![](https://assets.open.mp/assets/images/deathIcons/death-countryRifle.gif) | Rifle | 33 | WEAPON_RIFLE |
+| ![](https://assets.open.mp/assets/images/deathIcons/death-sniperRifle.gif) | Sniper Rifle | 34 | WEAPON_SNIPER |
+| ![](https://assets.open.mp/assets/images/deathIcons/death-rpg.gif) | Rocket Launcher | 35 | WEAPON_ROCKETLAUNCHER |
+| ![](https://assets.open.mp/assets/images/deathIcons/death-hsRocket.gif) | Heat Seeker | 36 | WEAPON_HEATSEEKER |
+| ![](https://assets.open.mp/assets/images/deathIcons/death-flameThrower.gif) | Flamethrower | 37 | WEAPON_FLAMETHROWER |
+| ![](https://assets.open.mp/assets/images/deathIcons/death-minigun.gif) | Minigun | 38 | WEAPON_MINIGUN | 
+| ![](https://assets.open.mp/assets/images/deathIcons/death-satchelCharge.gif) | Satchel Explosives | 39 | WEAPON_SATCHEL |
+| ![](https://assets.open.mp/assets/images/deathIcons/death-detonator.gif) | Bomb | 40 | WEAPON_BOMB |
+| ![](https://assets.open.mp/assets/images/deathIcons/death-sprayCan.gif) | Spray Can | 41 | WEAPON_SPRAYCAN |
+| ![](https://assets.open.mp/assets/images/deathIcons/death-fireExtinguisher.gif) | Fire Extinguisher | 42 | WEAPON_FIREEXTINGUISHER |
+| ![](https://assets.open.mp/assets/images/deathIcons/death-camera.gif) | Camera | 43 | WEAPON_CAMERA 
+| ![](https://assets.open.mp/assets/images/deathIcons/death-nightVisGoggles.gif) | Night Vision| 44 | - |
+| ![](https://assets.open.mp/assets/images/deathIcons/death-thermalGoggles.gif) | Thermal Goggles | 45 | - |
+| ![](https://assets.open.mp/assets/images/deathIcons/death-parachute.gif) | Parachute | 46 | WEAPON_PARACHUTE |
+| ![](https://assets.open.mp/assets/images/deathIcons/death-vehicle.gif) | Vehicle | 49 | WEAPON_VEHICLE | 
+| ![](https://assets.open.mp/assets/images/deathIcons/death-heliBlades.gif) | Helicopter Blades | 50 | 
+| ![](https://assets.open.mp/assets/images/deathIcons/death-explosion.gif) | Explosion | 51 | 
 
 
 
----
 
-| Hud icon                                                              | Death reason                                       | Definition              | ID  | Slot | Model | Clip size | Interchangeable ammo in slot | Notes                                                                                                            |
-| --------------------------------------------------------------------- | -------------------------------------------------- | ----------------------- | --- | ---- | ----- | ----- | -------- | --------------------------------------------------------------------------------------------------- |
-| ![](/images/weaponIcons/fist.png)<br/>Fist                            | ![](/images/deathIcons/death-fist.gif)             | -                       | 0   | 0    | -     | - | - | -                                                                                                                |
-| ![](/images/weaponIcons/brassKnuckles.png)<br/>Brass Knuckles         | ![](/images/deathIcons/death-brassKnuckles.gif)    | WEAPON_BRASSKNUCKLE     | 1   | 0    | 331   | - | - | -                                                                                                                |
-| ![](/images/weaponIcons/golfClub.png)<br/>Golf Club                   | ![](/images/deathIcons/death-golfClub.gif)         | WEAPON_GOLFCLUB         | 2   | 1    | 333   | - | - | -                                                                                                                |
-| ![](/images/weaponIcons/nightStick.png)<br/>Nite Stick                | ![](/images/deathIcons/death-nightstick.gif)       | WEAPON_NITESTICK        | 3   | 1    | 334   | - | - | -                                                                                                                |
-| ![](/images/weaponIcons/knife.png)<br/>Knife                          | ![](/images/deathIcons/death-knife.gif)            | WEAPON_KNIFE            | 4   | 1    | 335   | - | - | Can de-sync players when their throat is cut (they appear dead to other players). Also, knife death may not sync for players killed in AFK                                 |
-| ![](/images/weaponIcons/baseballBat.png)<br/>Baseball Bat             | ![](/images/deathIcons/death-baseballBat.gif)      | WEAPON_BAT              | 5   | 1    | 336   | - | - | -                                                                                                                |
-| ![](/images/weaponIcons/shovel.png)<br/>Shovel                        | ![](/images/deathIcons/death-shovel.gif)           | WEAPON_SHOVEL           | 6   | 1    | 337   | - | - | -                                                                                                                |
-| ![](/images/weaponIcons/poolCue.png)<br/>Pool Cue                     | ![](/images/deathIcons/death-poolCue.gif)          | WEAPON_POOLSTICK        | 7   | 1    | 338   | - | - | -                                                                                                                |
-| ![](/images/weaponIcons/katana.png)<br/>Katana                        | ![](/images/deathIcons/death-katana.gif)           | WEAPON_KATANA           | 8   | 1    | 339   | - | - | Can not decapitate players (like in single-player)                                                               |
-| ![](/images/weaponIcons/chainsaw.png)<br/>Chainsaw                    | ![](/images/deathIcons/death-chainsaw.gif)         | WEAPON_CHAINSAW         | 9   | 1    | 341   | - | - | -                                                                                                                |
-| ![](/images/weaponIcons/purpleDildo.png)<br/>Dildo             | ![](/images/deathIcons/death-purpleDildo.gif)      | WEAPON_DILDO            | 10  | 10   | 321   | - | - | -                                                                                                                |
-| ![](/images/weaponIcons/dildo.png)<br/>Dildo                          | ![](/images/deathIcons/death-dildo.gif)            | WEAPON_DILDO2           | 11  | 10   | 322   | - | - | -                                                                                                                |
-| ![](/images/weaponIcons/vibrator.png)<br/>Vibrator                    | ![](/images/deathIcons/death-vibrator.gif)         | WEAPON_VIBRATOR         | 12  | 10   | 323   | - | - | -                                                                                                                |
-| ![](/images/weaponIcons/silverVibrator.png)<br/>Vibrator       | ![](/images/deathIcons/death-silverVibrator.gif)   | WEAPON_VIBRATOR2        | 13  | 10   | 324   | - | - | -                                                                                                                |
-| ![](/images/weaponIcons/flowers.png)<br/>Flowers                      | ![](/images/deathIcons/death-flowers.gif)          | WEAPON_FLOWER           | 14  | 10   | 325   | - | - | -                                                                                                                |
-| ![](/images/weaponIcons/cane.png)<br/>Cane                            | ![](/images/deathIcons/death-cane.gif)             | WEAPON_CANE             | 15  | 10   | 326   | - | - | -                                                                                                                |
-| ![](/images/weaponIcons/grenade.png)<br/>Grenade                      | ![](/images/deathIcons/death-grenade.gif)          | WEAPON_GRENADE          | 16  | 8    | 342   | 1 | No | Does not produce fire. Only synced for players that were streamed-in when a grenade was thrown                                                                                            |
-| ![](/images/weaponIcons/tearGas.png)<br/>Teargas                     | ![](/images/deathIcons/death-tearGas.gif)          | WEAPON_TEARGAS          | 17  | 8    | 343   | 1 | No | The coughing effect is disabled in SA-MP. Only synced for players that were streamed-in when a tear gas grenade was thrown                                                                         |
-| ![](/images/weaponIcons/molotovCocktail.png)<br/>Molotov Cocktail     | ![](/images/deathIcons/death-molotovCocktail.gif)  | WEAPON_MOLTOV           | 18  | 8    | 344   | 1 | No | Produces fire. Only synced for players that were streamed-in when a molotov cocktail was thrown                                                                                                    |
-| ![](/images/weaponIcons/9mm.png)<br/>Colt 45                              | ![](/images/deathIcons/death-9mm.gif)              | WEAPON_COLT45           | 22  | 2    | 346   | 17 (34 for dual gun) | No | Skill can be set with [SetPlayerSkillLevel](../functions/SetplayerSkillLevel)                                    |
-| ![](/images/weaponIcons/silenced9mm.png)<br/>Silenced Pistol             | ![](/images/deathIcons/death-silenced9mm.gif)      | WEAPON_SILENCED         | 23  | 2    | 347   | 17 | No | Skill can be set with [SetPlayerSkillLevel](../functions/SetplayerSkillLevel)                                    |
-| ![](/images/weaponIcons/desertEagle.png)<br/>Desert Eagle             | ![](/images/deathIcons/death-desertEagle.gif)      | WEAPON_DEAGLE           | 24  | 2    | 348   | 7 | No | Skill can be set with [SetPlayerSkillLevel](../functions/SetplayerSkillLevel)                                    |
-| ![](/images/weaponIcons/shotgun.png)<br/>Shotgun                      | ![](/images/deathIcons/death-shotgun.gif)          | WEAPON_SHOTGUN          | 25  | 3    | 349   | 1 | Yes | Skill can be set with [SetPlayerSkillLevel](../functions/SetplayerSkillLevel)                                    |
-| ![](/images/weaponIcons/sawnoffShotgun.png)<br/>Sawn-off Shotgun       | ![](/images/deathIcons/death-sawnoffShotgun.gif)   | WEAPON_SAWEDOFF         | 26  | 3    | 350   | 2 (4 for dual gun) | Yes | Skill can be set with [SetPlayerSkillLevel](../functions/SetplayerSkillLevel)                                    |
-| ![](/images/weaponIcons/combatShotgun.png)<br/>Combat Shotgun         | ![](/images/deathIcons/death-combatShotgun.gif)    | WEAPON_SHOTGSPA         | 27  | 3    | 351   | 7 | Yes | Skill can be set with [SetPlayerSkillLevel](../functions/SetplayerSkillLevel)                                    |
-| ![](/images/weaponIcons/microSMG-Uzi.png)<br/>UZI           | ![](/images/deathIcons/death-microSMG-Uzi.gif)     | WEAPON_UZI              | 28  | 4    | 352   | 50 (100 for dual gun) | Yes | Skill can be set with [SetPlayerSkillLevel](../functions/SetplayerSkillLevel)                                    |
-| ![](/images/weaponIcons/mp5.png)<br/>MP5                              | ![](/images/deathIcons/death-mp5.gif)              | WEAPON_MP5              | 29  | 4    | 353   | 30 | Yes | Skill can be set with [SetPlayerSkillLevel](../functions/SetplayerSkillLevel)                                    |
-| ![](/images/weaponIcons/ak47.png)<br/>AK-47                           | ![](/images/deathIcons/death-ak47.gif)             | WEAPON_AK47             | 30  | 5    | 355   | 30 | Yes | Skill can be set with [SetPlayerSkillLevel](../functions/SetplayerSkillLevel)                                    |
-| ![](/images/weaponIcons/m4.png)<br/>M4                                | ![](/images/deathIcons/death-m4.gif)               | WEAPON_M4               | 31  | 5    | 356   | 50 | Yes | Skill can be set with [SetPlayerSkillLevel](../functions/SetplayerSkillLevel)                                    |
-| ![](/images/weaponIcons/tec9.png)<br/>TEC9                           | ![](/images/deathIcons/death-tec9.gif)             | WEAPON_TEC9             | 32  | 4    | 372   | 50 (100 for dual gun) | Yes | Skill can be set with [SetPlayerSkillLevel](../functions/SetplayerSkillLevel)                                    |
-| ![](/images/weaponIcons/countryRifle.png)<br/>Rifle           | ![](/images/deathIcons/death-countryRifle.gif)     | WEAPON_RIFLE            | 33  | 6    | 357   | 1 | No | Skill can be set with [SetPlayerSkillLevel](../functions/SetplayerSkillLevel), but it won't have any effect                                    |
-| ![](/images/weaponIcons/sniperRifle.png)<br/>Sniper Rifle             | ![](/images/deathIcons/death-sniperRifle.gif)      | WEAPON_SNIPER           | 34  | 6    | 358   | 1 | No | Skill can be set with [SetPlayerSkillLevel](../functions/SetplayerSkillLevel), but it won't have any effect                                    |
-| ![](/images/weaponIcons/rpg.png)<br/>Rocket Launcher                              | ![](/images/deathIcons/death-rpg.gif)              | WEAPON_ROCKETLAUNCHER   | 35  | 7    | 359   | 1 | No | Only synced for players that were streamed-in when the projectile was launched                                                                                                                |
-| ![](/images/weaponIcons/hsRocket.png)<br/>Heat Seeker                   | ![](/images/deathIcons/death-hsRocket.gif)         | WEAPON_HEATSEEKER       | 36  | 7    | 360   | 1 | No | Lock-on is not synced. Only synced for players that were streamed-in when the projectile was launched                                                                                            |
-| ![](/images/weaponIcons/flame-Thrower.png)<br/>Flamethrower           | ![](/images/deathIcons/death-flameThrower.gif)     | WEAPON_FLAMETHROWER     | 37  | 7    | 361   | 500 (shows in game as 50) | No | This is used by a damage by fire, even when the fire is created by a rocket explosion or a molotov. Produced fire does not sync between players                                                                                                                |
-| ![](/images/weaponIcons/minigun.png)<br/>Minigun                      | ![](/images/deathIcons/death-minigun.gif)          | WEAPON_MINIGUN          | 38  | 7    | 362   | 500 | No | -                                                                                                                |
-| ![](/images/weaponIcons/satchelCharge.png)<br/>Satchel Explosives         | ![](/images/deathIcons/death-satchelCharge.gif)    | WEAPON_SATCHEL          | 39  | 8    | 363   | 1 | No | Only synced for players that were streamed-in when the satchels were thrown                                      |
-| ![](/images/weaponIcons/detonator.png)<br/>Bomb                  | ![](/images/deathIcons/death-detonator.gif)        | WEAPON_BOMB             | 40  | 12   | 364   | - | - | Given automatically when players throw a satchel charge (see ID 39) (omit from anti-cheat checks). It also detonates bombs thrown by other players                            |
-| ![](/images/weaponIcons/spraycan.png)<br/>Spray Can                    | ![](/images/deathIcons/death-sprayCan.gif)         | WEAPON_SPRAYCAN         | 41  | 9    | 365   | 500 | No | Players that are sprayed choke                                                                                   |
-| ![](/images/weaponIcons/fireExtinguisher.png)<br/>Fire Extinguisher   | ![](/images/deathIcons/death-fireExtinguisher.gif) | WEAPON_FIREEXTINGUISHER | 42  | 9    | 366   | 500 | No | Players that are sprayed choke                                                                                   |
-| ![](/images/weaponIcons/camera.png)<br/>Camera                        | ![](/images/deathIcons/death-camera.gif)           | WEAPON_CAMERA           | 43  | 9    | 367   | 36 | No | Saves photos to player's gallery if enabled via pause menu (My Documents\GTA San Andreas User Files\Gallery)     |
-| ![](/images/weaponIcons/nightVisGoggles.png)<br/>Night Vision | ![](/images/deathIcons/death-nightVisGoggles.gif)  | -                       | 44  | 11   | 368   | - | - | Visual effects show for all players (fix available)                                                              |
-| ![](/images/weaponIcons/thermalGoggles.png)<br/>Thermal Goggles       | ![](/images/deathIcons/death-thermalGoggles.gif)   | -                       | 45  | 11   | 369   | - | - | Visual effects show for all players (fix available)                                                              |
-| ![](/images/weaponIcons/parachute.png)<br/>Parachute                  | ![](/images/deathIcons/death-parachute.gif)        | WEAPON_PARACHUTE        | 46  | 11   | 371   | - | - | Players will die if teleported while diving with a parachute (can be fixed using [ResetPlayerWeapons](../functions/ResetPlayerWeapons)). Parachutes are given when bailing out of aircraft (omit from anti-cheat checks) |
-| ![](/images/weaponIcons/cellphone.png)<br/>Cellphone                  | -                                                  | -                       | -   | -    | -     | - | - | Cut from the game.                                                                                               |
-| ![](/images/weaponIcons/jetpack.png)<br/>Jetpack                      | -                                                  | -                       | -   | -    | 370   | - | - | Doesn't work as a weapon. See [SetPlayerSpecialAction](../functions/SetPlayerSpecialAction).                     |
-| ![](/images/weaponIcons/skateboard.png)<br/>Skateboard                | -                                                  | -                       | -   | -    | -     | - | - | Cut from the game.                                                                                               |
-| Fake Pistol                                                           | ![](/images/deathIcons/death-fakePistol.gif)       | -                       | 47  | N/A  | N/A   | - | - | Only a death icon, can not be used in [GivePlayerWeapon](../functions/GivePlayerWeapon) etc.                     |
-| Vehicle                                                               | ![](/images/deathIcons/death-vehicle.gif)          | WEAPON_VEHICLE          | 49  | N/A  | N/A   | - | - | Only a death icon, can not be used in [GivePlayerWeapon](../functions/GivePlayerWeapon) etc.                     |
-| Helicopter Blades                                                     | ![](/images/deathIcons/death-heliBlades.gif)       | -                       | 50  | N/A  | N/A   | - | - | Only a death icon, can not be used in [GivePlayerWeapon](../functions/GivePlayerWeapon) etc.                     |
-| Explosion                                                             | ![](/images/deathIcons/death-explosion.gif)        | -                       | 51  | N/A  | N/A   | - | - | Only a death icon, can not be used in [GivePlayerWeapon](../functions/GivePlayerWeapon) etc. This may sometimes be used at an indirect damage through an exploding rocket or grenade                     |
-| Drowned                                                               | ![](/images/deathIcons/death-drowned.gif)          | WEAPON_DROWN            | 53  | N/A  | N/A   | - | - | Only a death icon, can not be used in [GivePlayerWeapon](../functions/GivePlayerWeapon) etc.                     |
-| Splat                                                                 | ![](/images/deathIcons/death-splat.gif)            | WEAPON_COLLISION        | 54  | N/A  | N/A   | - | - | Only a death icon, can not be used in [GivePlayerWeapon](../functions/GivePlayerWeapon) etc.                     |
-| Connect                                                               | ![](/images/deathIcons/death-connect.gif)          | -                       | 200 | N/A  | N/A   | - | - | Only usable in [SendDeathMessage](../functions/SendDeathMessage)                                                 |
-| Disconnect                                                            | ![](/images/deathIcons/death-disconnect.gif)       | -                       | 201 | N/A  | N/A   | - | - | Only usable in [SendDeathMessage](../functions/SendDeathMessage)                                                 |
-| Suicide                                                               | ![](/images/deathIcons/death-suicide.gif)          | -                       | 255 | N/A  | N/A   | - | - | Only a death icon, can not be used in [GivePlayerWeapon](../functions/GivePlayerWeapon) etc. Used when a player gets 0 HP by SetPlayerHealth, exploding in a vehicle etc.                     |
