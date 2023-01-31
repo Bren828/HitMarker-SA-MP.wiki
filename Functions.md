@@ -16,7 +16,7 @@
 > Change hitmarker color
 > * `playerid` - The ID of the player
 > * `type` - [Color definition](https://github.com/Bren828/HitMarker-SA-MP/wiki/Color-change)
-> * `color` - 
+> * `color` - The color to set. Supports alpha values.
 
 #### GetHitmarkerColor(playerid, type)
 > Узнать текущий цвет хитмаркера
@@ -52,19 +52,19 @@
 > Изменить положение хитмаркера 
 > * `playerid` - The ID of the player
 > * `crosshair_type` - [Position determination](https://github.com/Bren828/HitMarker-SA-MP/wiki/Change-position)
-> * `Float:x` - 
-> * `Float:y` - 
-> * `Float:size_x` - 
-> * `Float:size_y` - 
+> * `Float:x` - The X (left/right) coordinate to create the textdraw at.
+> * `Float:y` - The Y (up/down) coordinate to create the textdraw at.
+> * `Float:size_x` - Width
+> * `Float:size_y` - Height 
 
 #### GetHitmarkerPosition(playerid, crosshair_type, &Float:x, &Float:y, &Float:size_x, &Float:size_y)
 > Узнать текущие положение хитмаркера
 > * `playerid` - The ID of the player
 > * `crosshair_type` - [Position determination](https://github.com/Bren828/HitMarker-SA-MP/wiki/Change-position)
-> * `&Float:x` - 
-> * `&Float:y` - 
-> * `&Float:size_x` - 
-> * `&Float:size_y` - 
+> * `&Float:x` - The X (left/right) coordinate
+> * `&Float:y` - The Y (up/down) coordinate
+> * `&Float:size_x` - Width
+> * `&Float:size_y` - Height 
 
 #### HitmarkerEnablePlayerDamage(playerid, bool:enable)
 > Включить индикацию урона по игроку
