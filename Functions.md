@@ -15,19 +15,19 @@
 #### HitmarkerColor(playerid, type, color)
 > Change hitmarker color
 > * `playerid` - The ID of the player
-> * `type` - [Color definition](https://github.com/Bren828/HitMarker-SA-MP/blob/main/README.md#definition)
+> * `type` - [Color definition](https://github.com/Bren828/HitMarker-SA-MP/wiki/Color-change)
 > * `color` - 
 
 #### GetHitmarkerColor(playerid, type)
 > Узнать текущий цвет хитмаркера
 > * `playerid` - The ID of the player
-> * `type` - [Color definition](https://github.com/Bren828/HitMarker-SA-MP/blob/main/README.md#definition)
+> * `type` - [Color definition](https://github.com/Bren828/HitMarker-SA-MP/wiki/Color-change)
 > * Returns the color
 
 #### HitmarkerDisableWeapon(playerid, weaponid, bool:disable)
 > Выключить хитмаркер для определенного оружия
 > * `playerid` - The ID of the player
-> * `weaponid` - [Weapon IDs](https://github.com)
+> * `weaponid` - [Weapon IDs](https://github.com/Bren828/HitMarker-SA-MP/wiki/disabling-weapons)
 > * `disable` - `true` to enable / `false` to disable
 > * При отключении огневого оружия, отключается оружие (ID: 18, 37)
 > * При отключении взрывного оружия, отключается оружие (ID: 16, 35, 36, 39, 51) Не распространяется на воздушный транспорт.
@@ -35,13 +35,13 @@
 #### GetHitmarkerDisabledWeapon(playerid, weaponid)
 > Узнать статус хитмаркера у определенного оружия
 > * `playerid` - The ID of the player
-> * `weaponid` - [Weapon IDs](https://github.com)
+> * `weaponid` - [Weapon IDs](https://github.com/Bren828/HitMarker-SA-MP/wiki/disabling-weapons)
 > * Return (true) if enabled or (false) if disabled
 
 #### HitmarkerSoundDamage(playerid, soundid)
 > Включить звук попадания
 > * `playerid` - The ID of the player
-> * `soundid` - [Sound IDs](https://github.com/openmultiplayer/web/blob/master/docs/scripting/resources/sound-ids.md)
+> * `soundid` - Sound IDs
 
 #### GetHitmarkerSoundDamage(playerid)
 > Узнать текущий звук попадания
@@ -50,8 +50,8 @@
 
 #### HitmarkerPosition(playerid, crosshair_type, Float:x, Float:y, Float:size_x, Float:size_y)
 > Изменить положение хитмаркера 
-> * `playerid` - [Position determination](https://github.com/Bren828/HitMarker-SA-MP#change-position)
-> * `crosshair_type` - 
+> * `playerid` - The ID of the player
+> * `crosshair_type` - [Position determination](https://github.com/Bren828/HitMarker-SA-MP/wiki/Change-position)
 > * `Float:x` - 
 > * `Float:y` - 
 > * `Float:size_x` - 
@@ -60,7 +60,7 @@
 #### GetHitmarkerPosition(playerid, crosshair_type, &Float:x, &Float:y, &Float:size_x, &Float:size_y)
 > Узнать текущие положение хитмаркера
 > * `playerid` - The ID of the player
-> * `crosshair_type` - [Position determination](https://github.com/Bren828/HitMarker-SA-MP#change-position)
+> * `crosshair_type` - [Position determination](https://github.com/Bren828/HitMarker-SA-MP/wiki/Change-position)
 > * `&Float:x` - 
 > * `&Float:y` - 
 > * `&Float:size_x` - 
