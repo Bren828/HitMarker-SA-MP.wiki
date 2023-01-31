@@ -1,4 +1,4 @@
-## HitMarker
+# HitMarker
 A hitmarker is the little x that pops up in your crosshairs when one of your bullets hits someone in samp
 
 ## Reference
