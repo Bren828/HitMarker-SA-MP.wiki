@@ -8,3 +8,8 @@
   * Игрок умер от спец оружие воздушного транспорта пулемет
 * `HITMARKER_AIR_VEHICLE_WEAPON_ROCKETS`
   * Игрок умер от спец оружие воздушного транспорта ракета
+
+### Usage
+```pawn
+HitmarkerDisableWeapon(playerid, HITMARKER_AIR_VEHICLE_WEAPON_MINIGUN, true);
+```
