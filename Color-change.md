@@ -15,3 +15,10 @@
 * `HITMARKER_BODYPART_RIGHT_LEG`
   * При попадании по правой ноге
 * `HITMARKER_BODYPART_HEAD`
+
+### Usage
+```pawn
+HitmarkerColor(playerid, HITMARKER_BODYPART_TORSO, 0xFFFFFFFF);
+```
+
+
