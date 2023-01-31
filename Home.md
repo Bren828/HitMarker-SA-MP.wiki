@@ -1,6 +1,13 @@
 # HitMarker
 A hitmarker is the little x that pops up in your crosshairs when one of your bullets hits someone in samp
 
+## Main features
+* Изменение цвета хитмаркера при попадании в разные части тела игрока, транспорта, и при полном убийстве игрока.
+* Отключение хитмаркера для всех видов оружия, включая спец оружие воздушного транспорта.
+* Установка определенного звука при попадании.
+* Настройка положение и размера хитмаркера.
+* Включение/Выключение индикации попадания по игроку и по транспорту.
+
 ## Reference
 * [Definition](https://github.com/Bren828/HitMarker-SA-MP/wiki/Definition)
 * [Functions](https://github.com/Bren828/HitMarker-SA-MP/wiki/Functions)
