@@ -65,7 +65,7 @@ Standard File Definitions **a_samp.inc**
 | ![](https://assets.open.mp/assets/images/deathIcons/death-parachute.gif) | Parachute | 46 | WEAPON_PARACHUTE |
 | ![](https://assets.open.mp/assets/images/deathIcons/death-vehicle.gif) | Vehicle | 49 | WEAPON_VEHICLE | 
 
-##### icons from [open.mp](https://www.open.mp/docs/scripting/resources/weaponids)
+##### Icons from [open.mp](https://www.open.mp/docs/scripting/resources/weaponids)
 
 
 
