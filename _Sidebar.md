@@ -1,6 +1,7 @@
 * [Home](https://github.com/Bren828/HitMarker-SA-MP/wiki)
 * [Disabling](Disabling)
-  * [Color change](https://github.com/Bren828/HitMarker-SA-MP/wiki/Definitions-Color-change)
-  * [Disabling weapons](https://github.com/Bren828/HitMarker-SA-MP/wiki/Definitions-disabling-weapons)
-  * [Change position](https://github.com/Bren828/HitMarker-SA-MP/wiki/Disabling-Change-position)
+  * [Color change](https://github.com/Bren828/HitMarker-SA-MP/wiki/Color-change)
+  * [Disabling weapons](https://github.com/Bren828/HitMarker-SA-MP/wiki/disabling-weapons)
+  * [Change position](https://github.com/Bren828/HitMarker-SA-MP/wiki/Change-position)
+* [Functions](https://github.com/Bren828/HitMarker-SA-MP/wiki/Functions)
 
