@@ -1,4 +1,4 @@
-Дополнительные определение для хитмаркера
+Дополнительные определения для хитмаркера
 
 | Icon |Definition            | ID  | Notes | 
 -------|-----------------|-----|-------|
@@ -9,14 +9,13 @@
 | ![](https://assets.open.mp/assets/images/deathIcons/death-explosion.gif) | HITMARKER_AIR_VEHICLE_WEAPON_ROCKETS | 53 | Игрок умер от спец оружие воздушного транспорта ракета |
 
 
-
 ### Usage
 ```pawn
 HitmarkerDisableWeapon(playerid, HITMARKER_AIR_VEHICLE_WEAPON_MINIGUN, true);
 ```
 
 ---
-Standard file **a_samp.inc**
+Standard File Definitions **a_samp.inc**
 
 | Icon | Name           | Weapon IDs | Definition          |
 -------|----------------|------------|---------------------|
@@ -65,8 +64,6 @@ Standard file **a_samp.inc**
 | ![](https://assets.open.mp/assets/images/deathIcons/death-thermalGoggles.gif) | Thermal Goggles | 45 | - |
 | ![](https://assets.open.mp/assets/images/deathIcons/death-parachute.gif) | Parachute | 46 | WEAPON_PARACHUTE |
 | ![](https://assets.open.mp/assets/images/deathIcons/death-vehicle.gif) | Vehicle | 49 | WEAPON_VEHICLE | 
-| ![](https://assets.open.mp/assets/images/deathIcons/death-heliBlades.gif) | Helicopter Blades | 50 | 
-| ![](https://assets.open.mp/assets/images/deathIcons/death-explosion.gif) | Explosion | 51 | 
 
 
 
