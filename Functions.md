@@ -1,0 +1,88 @@
+
+#### HitmarkerEnabled(playerid)
+> Enable hitmarker
+> * `playerid` - The ID of the player
+
+#### HitmarkerDisable(playerid)
+> Disable hitmarker
+> * `playerid` - The ID of the player
+  
+#### bool:HitmarkerStatus(playerid)
+> Check hitmarker status
+> * `playerid` - The ID of the player
+> * Return (true) if enabled or (false) if disabled
+  
+#### HitmarkerColor(playerid, type, color)
+> Change hitmarker color
+> * `playerid` - The ID of the player
+> * `type` - [Color definition](https://github.com/Bren828/HitMarker-SA-MP/blob/main/README.md#definition)
+> * `color` - 
+
+#### GetHitmarkerColor(playerid, type)
+> Узнать текущий цвет хитмаркера
+> * `playerid` - The ID of the player
+> * `type` - [Color definition](https://github.com/Bren828/HitMarker-SA-MP/blob/main/README.md#definition)
+> * Returns the color
+
+#### HitmarkerDisableWeapon(playerid, weaponid, bool:disable)
+> Выключить хитмаркер для определенного оружия
+> * `playerid` - The ID of the player
+> * `weaponid` - [Weapon IDs](https://github.com)
+> * `disable` - `true` to enable / `false` to disable
+> * При отключении огневого оружия, отключается оружие (ID: 18, 37)
+> * При отключении взрывного оружия, отключается оружие (ID: 16, 35, 36, 39, 51) Не распространяется на воздушный транспорт.
+
+#### GetHitmarkerDisabledWeapon(playerid, weaponid)
+> Узнать статус хитмаркера у определенного оружия
+> * `playerid` - The ID of the player
+> * `weaponid` - [Weapon IDs](https://github.com)
+> * Return (true) if enabled or (false) if disabled
+
+#### HitmarkerSoundDamage(playerid, soundid)
+> Включить звук попадания
+> * `playerid` - The ID of the player
+> * `soundid` - [Sound IDs](https://github.com/openmultiplayer/web/blob/master/docs/scripting/resources/sound-ids.md)
+
+#### GetHitmarkerSoundDamage(playerid)
+> Узнать текущий звук попадания
+> * `playerid` - The ID of the player
+> * Returns sound ID
+
+#### HitmarkerPosition(playerid, crosshair_type, Float:x, Float:y, Float:size_x, Float:size_y)
+> Изменить положение хитмаркера 
+> * `playerid` - [Position determination](https://github.com/Bren828/HitMarker-SA-MP#change-position)
+> * `crosshair_type` - 
+> * `Float:x` - 
+> * `Float:y` - 
+> * `Float:size_x` - 
+> * `Float:size_y` - 
+
+#### GetHitmarkerPosition(playerid, crosshair_type, &Float:x, &Float:y, &Float:size_x, &Float:size_y)
+> Узнать текущие положение хитмаркера
+> * `playerid` - The ID of the player
+> * `crosshair_type` - [Position determination](https://github.com/Bren828/HitMarker-SA-MP#change-position)
+> * `&Float:x` - 
+> * `&Float:y` - 
+> * `&Float:size_x` - 
+> * `&Float:size_y` - 
+
+#### HitmarkerEnablePlayerDamage(playerid, bool:enable)
+> Включить индикацию урона по игроку
+> * `playerid` - The ID of the player
+> * `enable` - `true` to enable / `false` to disable
+> * По стандарту включено
+
+#### GetHitmarkerEnablePlayerDamage(playerid)
+> Узнать статус индикации урона по игроку
+> * `playerid` - The ID of the player
+> * Return (true) if enabled or (false) if disabled
+
+#### HitmarkerEnableVehicleDamage(playerid, bool:enable)
+> Включить индикацию урона по транспорту
+> * `playerid` - The ID of the player
+> * `enable` - `true` to enable / `false` to disable
+
+#### GetHitmarkerEnableVehicleDamage(playerid)
+> Узнать статус индикации урона по транспорту
+> * `playerid` - The ID of the player
+> * Return (true) if enabled or (false) if disabled
