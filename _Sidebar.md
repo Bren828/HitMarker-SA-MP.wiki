@@ -1,5 +1,5 @@
 * [Home](https://github.com/Bren828/HitMarker-SA-MP/wiki)
-* [Definition](Definition)
+* Definition
   * [Color change](https://github.com/Bren828/HitMarker-SA-MP/wiki/Color-change)
   * [Disabling weapons](https://github.com/Bren828/HitMarker-SA-MP/wiki/disabling-weapons)
   * [Change position](https://github.com/Bren828/HitMarker-SA-MP/wiki/Change-position)
