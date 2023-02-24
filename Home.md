@@ -24,7 +24,7 @@ A hitmarker is the little x that pops up in your crosshairs when one of your bul
 
 Include in your code and begin using the library:
 ```pawn
-#include <Hitmarker>
+#include <hitmarker>
 ```
 
 ## Example
