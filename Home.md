@@ -12,10 +12,11 @@ A hitmarker is the little x that pops up in your crosshairs when one of your bul
 
 * [Functions](https://github.com/Bren828/HitMarker-SA-MP/wiki/Functions)
 * [Definition](https://github.com/Bren828/HitMarker-SA-MP/wiki)
+  * [All](https://github.com/Bren828/HitMarker-SA-MP/wiki/All-Definition)
   * [Color change](https://github.com/Bren828/HitMarker-SA-MP/wiki/Color-change)
   * [Disabling weapons](https://github.com/Bren828/HitMarker-SA-MP/wiki/disabling-weapons)
   * [Change position](https://github.com/Bren828/HitMarker-SA-MP/wiki/Change-position)
-* [All Definition](https://github.com/Bren828/HitMarker-SA-MP/wiki/All-Definition)
+
 
 
 ## Download
