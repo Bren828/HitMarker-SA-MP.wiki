@@ -28,7 +28,7 @@
 > Выключить хитмаркер для определенного оружия
 > * `playerid` - The ID of the player
 > * `weaponid` - [Weapon IDs](https://github.com/Bren828/HitMarker-SA-MP/wiki/disabling-weapons)
-> * `disable` - `true` to enable / `false` to disable
+> * `disable` - `true` to disable / `false` to enable
 > * **При отключении огневого оружия, отключается оружие (ID: 18, 37)**
 > * **При отключении взрывного оружия, отключается оружие (ID: 16, 35, 36, 39, 51) Не распространяется на воздушный транспорт.**
 
@@ -36,7 +36,7 @@
 > Узнать статус хитмаркера у определенного оружия
 > * `playerid` - The ID of the player
 > * `weaponid` - [Weapon IDs](https://github.com/Bren828/HitMarker-SA-MP/wiki/disabling-weapons)
-> * Return (true) if enabled or (false) if disabled
+> * Return (true) if disabled or (false) if enabled
 
 #### HitmarkerSoundDamage(playerid, soundid)
 > Включить звук попадания
